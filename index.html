@@ -74,7 +74,7 @@ h2{font-size:clamp(34px,4.4vw,46px);font-weight:300;letter-spacing:-1px;line-hei
 .box li:before{content:"";position:absolute;left:0;top:.7em;width:7px;height:1px;background:var(--ink)}
 .box li b{font-weight:500}
 .projects{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px}
-.proj{display:flex;flex-direction:column}.proj .project-cover{display:block;width:100%;height:220px;object-fit:cover;object-position:top center;border-radius:12px;margin-bottom:20px;background:var(--bg2)}
+.proj{display:flex;flex-direction:column}.proj .project-cover{display:block;width:100%;height:220px;object-fit:cover;object-position:left top;border-radius:12px;margin-bottom:20px;background:var(--bg2)}
 .proj .tag{align-self:flex-start;font-size:13px;border:1px solid var(--line);border-radius:99px;padding:4px 12px;margin-bottom:18px;color:var(--mute)}
 .proj .tag.live{color:var(--ink);background:var(--bg2);font-weight:400}
 .team{display:grid;grid-template-columns:repeat(4,1fr);margin-top:36px;border:1px solid var(--line);border-radius:18px;overflow:hidden}
@@ -570,7 +570,7 @@ nav a:hover,nav a.on,footer nav a:hover{color:#8b744b!important}
 #labs .lab-feature:hover .lab-arrow{transform:translate(4px,-3px)}
 #labs .lab-heading p{margin-top:6px;color:#60727c;font:400 13px/1.7 Inter,Arial,sans-serif}
 #labs .lab-visual{width:100%;max-width:1120px;margin:0 auto;overflow:hidden;background:#e9e7df;aspect-ratio:16/9;max-height:560px;border-radius:16px}
-#labs .lab-visual img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center;transition:transform .7s cubic-bezier(.2,.65,.3,1)}
+#labs .lab-visual img{display:block;width:100%;height:100%;object-fit:cover;object-position:left top;transition:transform .7s cubic-bezier(.2,.65,.3,1)}
 #labs .lab-feature:hover .lab-visual img{transform:scale(1.012)}
 @media(max-width:600px){
  .ecosystem{padding-top:48px}
@@ -791,7 +791,7 @@ footer nav a{color:#5f6368!important}
 #labs .lab-visual{position:relative!important;display:flex!important;align-items:center!important;justify-content:center!important;min-height:260px!important;height:auto!important;max-height:420px!important;aspect-ratio:16/9!important;padding:0!important;overflow:hidden!important;background:#f1f3f4!important;border-radius:4px!important}
 #labs .lab-visual img{display:block!important;position:relative!important;inset:auto!important;width:100%!important;height:100%!important;max-height:420px!important;object-fit:contain!important;object-position:center!important}
 #labs .lab-visual:before,#labs .lab-visual:after{display:none!important;content:none!important}
-.proj .project-cover{display:block!important;width:100%!important;height:230px!important;object-fit:cover!important;object-position:top center!important;border-radius:4px!important;margin:0 0 20px!important;background:#f1f3f4!important}
+.proj .project-cover{display:block!important;width:100%!important;height:auto!important;aspect-ratio:16/10!important;object-fit:cover!important;object-position:left top!important;border-radius:4px!important;margin:0 0 20px!important;background:#f1f3f4!important}
 .proj:before{display:none!important;content:none!important}
 #lab-view .gal,#proj-view .gal{display:flex!important}
 #lab-view .gal img,#proj-view .gal img{display:block!important;max-height:380px!important;object-fit:contain!important}
@@ -815,7 +815,7 @@ footer .copy span{white-space:nowrap!important}
 @media(max-width:600px){
  .inspiration-image{min-height:180px!important}
  #labs .lab-visual{min-height:180px!important}
- .proj .project-cover{height:210px!important}
+ .proj .project-cover{height:auto!important;aspect-ratio:16/10!important}
  footer .wrap{padding-left:22px!important;padding-right:22px!important}
  footer .copy{gap:6px 14px!important}
 }
@@ -879,8 +879,8 @@ footer .copy span{white-space:nowrap!important}
 }
 #labs .lab-visual:before,#labs .lab-visual:after{display:none!important;content:none!important}
 .proj .project-cover{
-  display:block!important;width:100%!important;height:230px!important;
-  margin:0 0 20px!important;object-fit:cover!important;
+  display:block!important;width:100%!important;height:auto!important;aspect-ratio:16/10!important;
+  margin:0 0 20px!important;object-fit:cover!important;object-position:left top!important;
 }
 .proj:before{display:none!important;content:none!important}
 @media(max-width:700px){
@@ -892,7 +892,7 @@ footer .copy span{white-space:nowrap!important}
  #labs .lab-heading{padding:0!important}
  #labs .lab-visual{min-height:0!important;height:260px!important;aspect-ratio:16/9!important}
  #labs .lab-visual img{max-height:260px!important}
- .proj .project-cover{height:210px!important}
+ .proj .project-cover{height:auto!important;aspect-ratio:16/10!important}
 }
 
 
