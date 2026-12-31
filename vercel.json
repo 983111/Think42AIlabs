@@ -6,10 +6,6 @@
       "use": "@vercel/static"
     },
     {
-      "src": "founder.html",
-      "use": "@vercel/static"
-    },
-    {
       "src": "privacy.html",
       "use": "@vercel/static"
     },
@@ -31,10 +27,6 @@
     }
   ],
   "rewrites": [
-    {
-      "source": "/founder",
-      "destination": "/founder.html"
-    },
     {
       "source": "/privacy",
       "destination": "/privacy.html"
